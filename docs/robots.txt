@@ -1,0 +1,5 @@
+# Canonical: https://casoukmilert.github.io/deeptutor/
+User-agent: *
+Allow: /
+
+Sitemap: https://casoukmilert.github.io/deeptutor/sitemap.xml
